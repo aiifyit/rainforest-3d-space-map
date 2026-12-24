@@ -1,0 +1,11 @@
+Texture sources
+CC0, Poly Haven
+https://polyhaven.com/a/japanese_cedar_bark
+https://polyhaven.com/a/forest_leaves_03
+https://polyhaven.com/a/river_small_rocks
+https://polyhaven.com/a/rough_wood
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/dark_rock
+
+Water normals from Three.js examples
+https://github.com/mrdoob/three.js/blob/dev/examples/textures/waternormals.jpg

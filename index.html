@@ -2,17 +2,135 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <meta name="theme-color" content="#08100c" />
-    <title>Rainforest Space Map</title>
-    <script type="module" crossorigin src="./assets/index-CGYtRffo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BrpZtQ4o.css">
+    <title>Rainforest Creek • Astra</title>
+    <script type="module" crossorigin src="./assets/index-DB8r0anU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DYa5xdWK.css">
   </head>
   <body>
-    <div id="app"></div>
+    <canvas id="view"></canvas>
+    <div id="hud">
+      <header class="glass">
+        <svg
+          viewBox="0 0 44 40"
+          width="41"
+          fill="none"
+          stroke="var(--mint)"
+          stroke-width="2.1"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="m3 26 7-11H7l7-11 6 10M12 26l9-13h-4L25 1l8 12h-4l9 13H12M25 26v4M3 32q9-4 18 0t19-1M9 37q5-2 12 0t13 0"
+          />
+        </svg>
+        <div>Rainforest Creek<small>British Columbia, Canada</small></div>
+      </header>
+      <div class="tools">
+        <label class="glass"
+          ><i data-lucide="box"></i><span id="worldName">Astra 3D World</span
+          ><i data-lucide="chevron-down"></i
+          ><select id="world" aria-label="Scene">
+            <option>Astra 3D World</option>
+            <option>Raw 3D Splat</option>
+          </select></label
+        >
+        <button class="glass" id="load" title="Load Scene">
+          <i data-lucide="folder-open"></i><span>Load Scene</span></button
+        ><input hidden type="file" id="file" accept=".ply,.splat" />
+      </div>
+      <div class="glass" id="scalePanel" hidden>
+        Splat scale<input
+          type="range"
+          id="scale"
+          min=".05"
+          max="2"
+          step=".01"
+          value=".62"
+        /><output>0.62</output>
+      </div>
+      <section class="glass" id="mapBox">
+        <div>
+          <i data-lucide="map"></i>Space Map<button
+            id="expand"
+            title="Resize map"
+          >
+            <i data-lucide="maximize-2"></i>
+          </button>
+        </div>
+        <canvas id="map" width="400" height="300"></canvas>
+      </section>
+      <footer>
+        <div class="glass" id="flight" hidden>
+          <button id="play" title="Play or pause">
+            <i data-lucide="play"></i></button
+          ><span id="time">0.0s</span
+          ><input
+            aria-label="Flight position"
+            id="seek"
+            type="range"
+            min="0"
+            max="1"
+            step=".001"
+            value="0"
+          /><label
+            ><span id="rate">1×</span><i data-lucide="chevron-down"></i
+            ><select id="speed" aria-label="Speed">
+              <option>0.5×</option>
+              <option selected>1×</option>
+              <option>2×</option>
+            </select></label
+          >
+        </div>
+        <nav class="glass">
+          <button id="free" class="active" title="Free Fly">
+            <i data-lucide="navigation"></i><span>Free Fly</span></button
+          ><button id="drone" title="Drone Autopilot">
+            <i data-lucide="drone"></i><span>Drone</span></button
+          ><button id="orbit" title="Orbit / Map">
+            <i data-lucide="orbit"></i><span>Orbit</span></button
+          ><b></b
+          ><label
+            ><i data-lucide="camera"></i><span id="presetName">Creek Entry</span
+            ><i data-lucide="chevron-up"></i
+            ><select id="preset" aria-label="Camera preset">
+              <option value="entry">Creek Entry</option>
+              <option value="mid">Mid Corridor</option>
+              <option value="canopy">Canopy Overview</option>
+              <option value="topdown">Top-Down Map</option>
+            </select></label
+          >
+        </nav>
+      </footer>
+      <div class="right">
+        <button class="glass" id="help" title="Controls">
+          <i data-lucide="circle-help"></i></button
+        ><button class="glass" id="full" title="Fullscreen">
+          <i data-lucide="maximize"></i>
+        </button>
+      </div>
+      <aside class="glass" hidden>
+        <strong>Viewer controls</strong>
+        <p>
+          Drag to look · WASD or arrows to fly<br />Q / E to descend or rise ·
+          Shift to sprint
+        </p>
+        Use Drone to follow the 24 m flight. In Orbit, drag to rotate and pinch
+        or scroll to zoom. Tap the map to jump, or drop a .ply or .splat file to
+        open it.
+      </aside>
+      <div id="pad" class="glass">
+        <button data-key="q">−</button><button data-key="w">↑</button
+        ><button data-key="e">+</button><button data-key="a">←</button
+        ><button data-key="s">↓</button><button data-key="d">→</button>
+      </div>
+    </div>
+    <button class="glass" id="hide" title="Show or hide interface">
+      <i data-lucide="eye"></i>
+    </button>
+    <div class="glass" id="notice" hidden></div>
   </body>
 </html>
