@@ -1,0 +1,495 @@
+{
+  "source_video": "https://www.youtube.com/watch?v=H-29hb_HzuU",
+  "segment_start_sec": 174.0,
+  "segment_end_sec": 189.5,
+  "coordinate_system": "right-handed Y-up (Three.js native, +Y up, -Z initial flight direction)",
+  "units": "meters (flight path normalized to 24.0m over 15.5s)",
+  "stats": {
+    "registered_views": 192,
+    "aligned_depth_views": 185,
+    "sparse_colmap_points": 27880,
+    "dense_splat_count": 420000,
+    "median_depth_rel_error": 0.0434,
+    "voxel_size_m": 0.065
+  },
+  "bounds": {
+    "min": [
+      -10.475,
+      -3.351,
+      -22.773
+    ],
+    "max": [
+      12.164,
+      7.897,
+      22.204
+    ],
+    "center": [
+      0.952,
+      0.36,
+      -0.461
+    ]
+  },
+  "initial_camera": {
+    "position": [
+      -0.6297,
+      0.458,
+      7.4733
+    ],
+    "look_at": [
+      -2.6835,
+      0.5931,
+      6.756
+    ],
+    "fov": 68
+  },
+  "keyframes": [
+    {
+      "frame_idx": 0,
+      "timestamp_sec": 174.0,
+      "position": [
+        0.8664,
+        0.2968,
+        8.285
+      ],
+      "look_at": [
+        -0.6297,
+        0.458,
+        7.4733
+      ]
+    },
+    {
+      "frame_idx": 1,
+      "timestamp_sec": 174.5,
+      "position": [
+        0.143,
+        0.3575,
+        7.7665
+      ],
+      "look_at": [
+        -1.2777,
+        0.4897,
+        7.3026
+      ]
+    },
+    {
+      "frame_idx": 2,
+      "timestamp_sec": 175.0,
+      "position": [
+        -0.6297,
+        0.458,
+        7.4733
+      ],
+      "look_at": [
+        -1.8048,
+        0.4174,
+        7.1333
+      ]
+    },
+    {
+      "frame_idx": 3,
+      "timestamp_sec": 175.5,
+      "position": [
+        -1.2777,
+        0.4897,
+        7.3026
+      ],
+      "look_at": [
+        -2.2882,
+        0.3601,
+        6.9703
+      ]
+    },
+    {
+      "frame_idx": 4,
+      "timestamp_sec": 176.0,
+      "position": [
+        -1.8048,
+        0.4174,
+        7.1333
+      ],
+      "look_at": [
+        -2.6835,
+        0.5931,
+        6.756
+      ]
+    },
+    {
+      "frame_idx": 5,
+      "timestamp_sec": 176.5,
+      "position": [
+        -2.2882,
+        0.3601,
+        6.9703
+      ],
+      "look_at": [
+        -3.0418,
+        0.5172,
+        6.6225
+      ]
+    },
+    {
+      "frame_idx": 6,
+      "timestamp_sec": 177.0,
+      "position": [
+        -2.6835,
+        0.5931,
+        6.756
+      ],
+      "look_at": [
+        -3.4183,
+        0.4723,
+        6.4683
+      ]
+    },
+    {
+      "frame_idx": 7,
+      "timestamp_sec": 177.5,
+      "position": [
+        -3.0418,
+        0.5172,
+        6.6225
+      ],
+      "look_at": [
+        -3.7685,
+        0.3643,
+        6.4092
+      ]
+    },
+    {
+      "frame_idx": 8,
+      "timestamp_sec": 178.0,
+      "position": [
+        -3.4183,
+        0.4723,
+        6.4683
+      ],
+      "look_at": [
+        -3.738,
+        0.0623,
+        6.5224
+      ]
+    },
+    {
+      "frame_idx": 9,
+      "timestamp_sec": 178.5,
+      "position": [
+        -3.7685,
+        0.3643,
+        6.4092
+      ],
+      "look_at": [
+        0.7941,
+        -0.0875,
+        2.1644
+      ]
+    },
+    {
+      "frame_idx": 10,
+      "timestamp_sec": 179.0,
+      "position": [
+        -3.738,
+        0.0623,
+        6.5224
+      ],
+      "look_at": [
+        0.9524,
+        -0.0855,
+        1.6283
+      ]
+    },
+    {
+      "frame_idx": 11,
+      "timestamp_sec": 179.5,
+      "position": [
+        0.7941,
+        -0.0875,
+        2.1644
+      ],
+      "look_at": [
+        1.0889,
+        -0.0796,
+        1.1219
+      ]
+    },
+    {
+      "frame_idx": 12,
+      "timestamp_sec": 180.0,
+      "position": [
+        0.9524,
+        -0.0855,
+        1.6283
+      ],
+      "look_at": [
+        1.2239,
+        -0.0604,
+        0.6404
+      ]
+    },
+    {
+      "frame_idx": 13,
+      "timestamp_sec": 180.5,
+      "position": [
+        1.0889,
+        -0.0796,
+        1.1219
+      ],
+      "look_at": [
+        1.3163,
+        -0.0437,
+        0.1659
+      ]
+    },
+    {
+      "frame_idx": 14,
+      "timestamp_sec": 181.0,
+      "position": [
+        1.2239,
+        -0.0604,
+        0.6404
+      ],
+      "look_at": [
+        1.3814,
+        -0.027,
+        -0.3069
+      ]
+    },
+    {
+      "frame_idx": 15,
+      "timestamp_sec": 181.5,
+      "position": [
+        1.3163,
+        -0.0437,
+        0.1659
+      ],
+      "look_at": [
+        1.409,
+        -0.0297,
+        -0.8124
+      ]
+    },
+    {
+      "frame_idx": 16,
+      "timestamp_sec": 182.0,
+      "position": [
+        1.3814,
+        -0.027,
+        -0.3069
+      ],
+      "look_at": [
+        1.3946,
+        -0.0428,
+        -1.4097
+      ]
+    },
+    {
+      "frame_idx": 17,
+      "timestamp_sec": 182.5,
+      "position": [
+        1.409,
+        -0.0297,
+        -0.8124
+      ],
+      "look_at": [
+        1.3458,
+        -0.0752,
+        -2.0657
+      ]
+    },
+    {
+      "frame_idx": 18,
+      "timestamp_sec": 183.0,
+      "position": [
+        1.3946,
+        -0.0428,
+        -1.4097
+      ],
+      "look_at": [
+        1.2298,
+        -0.121,
+        -2.7977
+      ]
+    },
+    {
+      "frame_idx": 19,
+      "timestamp_sec": 183.5,
+      "position": [
+        1.3458,
+        -0.0752,
+        -2.0657
+      ],
+      "look_at": [
+        1.0847,
+        -0.1743,
+        -3.5245
+      ]
+    },
+    {
+      "frame_idx": 20,
+      "timestamp_sec": 184.0,
+      "position": [
+        1.2298,
+        -0.121,
+        -2.7977
+      ],
+      "look_at": [
+        0.956,
+        -0.2382,
+        -4.247
+      ]
+    },
+    {
+      "frame_idx": 21,
+      "timestamp_sec": 184.5,
+      "position": [
+        1.0847,
+        -0.1743,
+        -3.5245
+      ],
+      "look_at": [
+        0.8539,
+        -0.3022,
+        -4.9685
+      ]
+    },
+    {
+      "frame_idx": 22,
+      "timestamp_sec": 185.0,
+      "position": [
+        0.956,
+        -0.2382,
+        -4.247
+      ],
+      "look_at": [
+        0.8084,
+        -0.3374,
+        -5.6932
+      ]
+    },
+    {
+      "frame_idx": 23,
+      "timestamp_sec": 185.5,
+      "position": [
+        0.8539,
+        -0.3022,
+        -4.9685
+      ],
+      "look_at": [
+        0.8032,
+        -0.3482,
+        -6.4115
+      ]
+    },
+    {
+      "frame_idx": 24,
+      "timestamp_sec": 186.0,
+      "position": [
+        0.8084,
+        -0.3374,
+        -5.6932
+      ],
+      "look_at": [
+        0.8105,
+        -0.3318,
+        -7.1128
+      ]
+    },
+    {
+      "frame_idx": 25,
+      "timestamp_sec": 186.5,
+      "position": [
+        0.8032,
+        -0.3482,
+        -6.4115
+      ],
+      "look_at": [
+        0.8144,
+        -0.3569,
+        -7.6976
+      ]
+    },
+    {
+      "frame_idx": 26,
+      "timestamp_sec": 187.0,
+      "position": [
+        0.8105,
+        -0.3318,
+        -7.1128
+      ],
+      "look_at": [
+        0.8237,
+        -0.3722,
+        -8.2439
+      ]
+    },
+    {
+      "frame_idx": 27,
+      "timestamp_sec": 187.5,
+      "position": [
+        0.8144,
+        -0.3569,
+        -7.6976
+      ],
+      "look_at": [
+        0.8349,
+        -0.3988,
+        -8.8141
+      ]
+    },
+    {
+      "frame_idx": 28,
+      "timestamp_sec": 188.0,
+      "position": [
+        0.8237,
+        -0.3722,
+        -8.2439
+      ],
+      "look_at": [
+        0.8487,
+        -0.425,
+        -9.3807
+      ]
+    },
+    {
+      "frame_idx": 29,
+      "timestamp_sec": 188.5,
+      "position": [
+        0.8349,
+        -0.3988,
+        -8.8141
+      ],
+      "look_at": [
+        0.8664,
+        -0.451,
+        -9.944
+      ]
+    },
+    {
+      "frame_idx": 30,
+      "timestamp_sec": 189.0,
+      "position": [
+        0.8487,
+        -0.425,
+        -9.3807
+      ],
+      "look_at": [
+        0.8664,
+        -0.451,
+        -9.944
+      ]
+    },
+    {
+      "frame_idx": 31,
+      "timestamp_sec": 189.5,
+      "position": [
+        0.8664,
+        -0.451,
+        -9.944
+      ],
+      "look_at": [
+        0.8664,
+        -0.451,
+        -10.944
+      ]
+    }
+  ]
+}
